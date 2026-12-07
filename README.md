@@ -40,7 +40,11 @@
 <h3></h3>
 <h2>Música que estou ouvindo no Spotify!</h2>
 
-<kbd> [![Spotify](https://kittinanx.com)](https://spotify.com)</kbd>
+<kbd>
+  <a href="https://spotify.com" target="_blank">
+    <img src="https://kittinanx.com" alt="Spotify">
+  </a>
+</kbd>
 
 
 <!--![snake gif](https://raw.githubusercontent.com)-->
