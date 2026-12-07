@@ -40,7 +40,7 @@
 <h3></h3>
 <h2>Música que estou ouvindo no Spotify!</h2>
 
-<kbd> [![Spotify](https://novatorem-hazel-eight.vercel.app/api/spotify)](https://open.spotify.com/user/DeiltonRodrigues)</kbd>
+<kbd> [![Spotify](https://kittinanx.com)](https://spotify.com)</kbd>
 
 <!--![snake gif](https://raw.githubusercontent.com)-->
 
