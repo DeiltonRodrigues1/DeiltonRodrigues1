@@ -1,5 +1,4 @@
 <kbd align="center">
-<kbd align="center">
 <h1>Passa um café, puxa uma cadeira na nuvem e bem-vindo(a)!</h1></br>
 <div style="display: inline_block"><br>
 <kbd>
@@ -27,5 +26,4 @@
 
 <kbd> [![Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ibxvywnw08iinjj31twxxx1aq&count=1&radius=19&unique=1&duration=1&album=1&footer=wave&width=620)](https://spotify.com)</kbd>
 
-</div>
 </div>
