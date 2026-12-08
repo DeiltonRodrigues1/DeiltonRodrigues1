@@ -1,6 +1,6 @@
 <div align="center">
 <kbd align="center">
-<h1>Passa um café, puxa uma cadeira na nuvem e bem-vindo(a)! ☕☁️</h1></br>
+<h1>Passa um café, puxa uma cadeira na nuvem e bem-vindo(a)!</h1></br>
 <div style="display: inline_block"><br>
 <kbd>
  
