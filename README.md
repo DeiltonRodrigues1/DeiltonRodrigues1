@@ -10,16 +10,8 @@
 
 <div align="center">
 
-<img height="320" src="https://giphy.com" alt="Salesforce Astro" /><br><br>
+<img height="320" src="" alt="Salesforce Astro" /><br><br>
 
-
- <kbd><img align="center" alt="DeiltonRodrigues-Js" height="25" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></kbd>&nbsp;&nbsp;&nbsp;
- <kbd><img align="center" alt="DeiltonRodrigues-HTML" height="25" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></kbd>&nbsp;&nbsp;&nbsp;
- <kbd><img align="center" alt="DeiltonRodrigues-CSS" height="25" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></kbd>&nbsp;&nbsp;&nbsp;
- <kbd><img align="center" alt="DeiltonRodrigues-APEX" height="25" width="50" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFeSrulYoNAePi9YSCIrCEIibJqgF0_QCP1w&usqp=CAU"></kbd>&nbsp;&nbsp;&nbsp;
- <kbd><img align="center" alt="DeiltonRodrigues-APEX" height="25" width="50" src="https://developer.salesforce.com/resources2/quests/badge2.png"></kbd>&nbsp;&nbsp;&nbsp;
-  <kbd><img align="center" alt="DeiltonRodrigues-APEX" height="25" width="50" src="https://demandblue.com/wp-content/uploads/2018/04/lighting.jpg"></kbd>&nbsp;&nbsp;&nbsp;
- <kbd><img align="center" alt="DeiltonRodrigues-APEX" height="25" width="50" src="https://res.cloudinary.com/hy4kyit2a/f_auto,fl_lossy,q_70/learn/modules/lex_dev_visualforce/7998e9bbdff36b923bb01ff7a5f918f5_badge.png"></kbd>
   
  </div>
 
