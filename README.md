@@ -40,13 +40,7 @@
 <h3></h3>
 <h2>Música que estou ouvindo no Spotify!</h2>
 
-<kbd>
-  <a href="https://spotify.com" target="_blank">
-    <img src="https://workers.dev" alt="Spotify">
-  </a>
-</kbd>
-
-
+<kbd> [![Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ibxvywnw08iinjj31twxxx1aq&count=1&radius=19&unique=1&duration=1&album=1&footer=wave)](https://spotify.com)</kbd>
 
 <!--![snake gif](https://raw.githubusercontent.com)-->
 
