@@ -5,7 +5,7 @@
 <kbd>
  
 <p align="center">
- <img src="https://readme-typing-svg.demolab.com/?lines=Eu sou Deilton Rodrigues;Desenvolvedor Salesforce;Músico;Artista Plástico;Bora codar?🤓&font=Fira%20Code&center=true&width=660&height=50&duration=4000&pause=1000" alt="">
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&center=true&width=650&height=80&lines=Salesforce+Developer+%E2%98%81%EF%B8%8F;C%C3%B3digo+limpo+em+Apex+%26+LWC+%E2%9A%A1;Desbravando+o+Agentforce+%F0%9F%A4%96;Da+l%C3%B3gica+%C3%A0+inova%C3%A7%C3%A3o+%F0%9F%9B%B0%EF%B8%8F;bora+codar%3F+%F0%9F%9A%80" alt="Typing SVG" /></a>
 </p>
 
 <div align="center">
