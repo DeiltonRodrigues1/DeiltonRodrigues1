@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img height="320" src="" alt="Salesforce Astro" /><br><br>
+<img height="320" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdW1hMHZpdjg3OW5seGdhbmJ5N3Q4aWhqdzd5bG1haXZjMnVvY2JwaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/DivlOk2S7HzyOTc7my/giphy.gif" alt="Salesforce Astro" /><br><br>
 
   
  </div>
