@@ -42,9 +42,10 @@
 
 <kbd>
   <a href="https://spotify.com" target="_blank">
-    <img src="https://kittinanx.com" alt="Spotify">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ibxvywnw08iinjj31twxxx1aq" alt="Spotify recently played">
   </a>
 </kbd>
+
 
 
 <!--![snake gif](https://raw.githubusercontent.com)-->
