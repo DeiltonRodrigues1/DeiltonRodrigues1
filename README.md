@@ -27,12 +27,6 @@
 
 <kbd> [![Spotify](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=ibxvywnw08iinjj31twxxx1aq&count=1&radius=19&unique=1&duration=1&album=1&footer=wave&width=620)](https://spotify.com)</kbd>
 <br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
-  <img alt="github contribution grid snake animation" src="(https://raw.githubusercontent.com/DeiltonRodrigues1/DeiltonRodrigues1/refs/heads/output/github-contribution-grid-snake-dark.svg)">
-
-</picture>
-
+<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/DeiltonRodrigues1/DeiltonRodrigues1/refs/heads/output/github-contribution-grid-snake-dark.svg">
 
 </div>
